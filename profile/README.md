@@ -8,4 +8,4 @@ Discord : https://discord.gg/pafDjQYcC8
 
 Releases : https://github.com/permuxlinux/releases
 
-Tutorial : https://github.com/permuxlinux/wiki/INSTALL.md
+Tutorial : [https://github.com/permuxlinux/wiki and INSTALL.md](https://github.com/permuxlinux/wiki/blob/main/INSTALL.md)
