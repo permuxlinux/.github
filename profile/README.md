@@ -9,7 +9,7 @@ It starts with the Chromebook's own kernel in reserve, never touches the firmwar
 | | |
 |---|---|
 | Source code, scripts, kernel patches and documentation | [permuxlinux/permux](https://github.com/permuxlinux/permux) |
-| Installer image and kernel packages | [Releases](https://github.com/permuxlinux/permux/releases) |
+| Installer image (`.img.xz`) | [Releases](https://github.com/permuxlinux/releases/releases) |
 | Website and full guide (in French) | [permux.qd.je](https://permux.qd.je/) |
 | APT repository | [apt.permux.qd.je](https://apt.permux.qd.je/) |
 | Website source | [permuxlinux/website](https://github.com/permuxlinux/website) |
@@ -26,7 +26,7 @@ It starts with the Chromebook's own kernel in reserve, never touches the firmwar
 ## Getting started
 
 1. Read the [guide](https://permux.qd.je/) or [docs/guide.md](https://github.com/permuxlinux/permux/blob/main/docs/guide.md).
-2. Download `permux-installer.img.xz` and `SHA256SUMS` from the [Releases](https://github.com/permuxlinux/permux/releases).
+2. Download `permux-installer.img.xz` from the [Releases](https://github.com/permuxlinux/releases/releases).
 3. Write the image to a USB drive, boot it on the CM14 and follow the installer.
 
 To build Permux yourself, start with [docs/build.md](https://github.com/permuxlinux/permux/blob/main/docs/build.md).
