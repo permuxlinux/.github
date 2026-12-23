@@ -25,7 +25,7 @@ It starts with the Chromebook's own kernel in reserve, never touches the firmwar
 
 ## Getting started
 
-1. Read the [guide](https://permux.qd.je/) or [docs/guide.md](https://github.com/permuxlinux/permux/blob/main/docs/guide.md).
+1. Read the [wiki](https://github.com/permuxlinux/wiki/blob/main/INSTALL.md) OR the[developper guide](https://github.com/permuxlinux/permux/tree/main/docs) (may be not updated).
 2. Download `permux-installer.img.xz` from the [Releases](https://github.com/permuxlinux/releases/releases).
 3. Write the image to a USB drive, boot it on the CM14 and follow the installer.
 
