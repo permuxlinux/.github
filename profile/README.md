@@ -8,11 +8,10 @@ It starts with the Chromebook's own kernel in reserve, never touches the firmwar
 
 | | |
 |---|---|
-| Source code, scripts, kernel patches and documentation | [permuxlinux/permux](https://github.com/permuxlinux/permux) |
+| Source code, scripts, kernel patches and developper documentation | [permuxlinux/permux](https://github.com/permuxlinux/permux) |
 | Installer image (`.img.xz`) | [Releases](https://github.com/permuxlinux/releases/releases) |
-| Website and full guide (in French) | [permux.qd.je](https://permux.qd.je/) |
 | APT repository | [apt.permux.qd.je](https://apt.permux.qd.je/) |
-| Website source | [permuxlinux/website](https://github.com/permuxlinux/website) |
+| Wiki | [permuxlinux/wiki](https://github.com/permuxlinux/wiki) |
 
 ## What works
 
